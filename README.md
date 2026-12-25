@@ -14,6 +14,8 @@ Download the latest version:
 curl -fsSLO https://raw.githubusercontent.com/nicebots-xyz/bad-domains-list/main/crypto-casino.txt
 ```
 
+With uBlock Origin installed, [add the list as a filter](https://subscribe.adblockplus.org/?location=https%3A%2F%2Fraw.githubusercontent.com%2Fnicebots-xyz%2Fbad-domains-list%2Fmain%2Fcrypto-casino.txt&title=NiceBots%20Crypto%20Casino%20Scams).
+
 ## Important limitations
 
 - Treat these domains as indicators, not proof of who operates the campaign.
